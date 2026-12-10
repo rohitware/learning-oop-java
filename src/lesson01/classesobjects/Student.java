@@ -1,3 +1,5 @@
+package lesson01.classesobjects;
+
 public class Student {
     String name;
     int age;

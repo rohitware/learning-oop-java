@@ -1,8 +1,9 @@
+package lesson01.classesobjects;
+
 public class Dog {
     // Fields (state)
     String name;
     int age;
-
     // Constructor
     public Dog(String name, int age) {
         this.name = name;
